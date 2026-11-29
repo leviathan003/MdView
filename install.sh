@@ -2,9 +2,9 @@
 # Installs mdview (markdown viewer) and mdterm (terminal that shows its images) for Linux and macOS:
 # private venv, `mdview` + `mdterm` commands, `cat` hook for bash/zsh/fish (markdown files only) and an app-menu
 # entry. Your default terminal is never changed. Re-running upgrades in place.
-# From a checkout: ./install.sh    From the web: curl -fsSL <raw-url>/install.sh | sh
+# From a checkout: ./install.sh    From the web: curl -fsSL https://raw.githubusercontent.com/leviathan003/MdView/main/install.sh | sh
 set -eu
-REPO="${MDVIEW_REPO:-https://github.com/OWNER/mdview}"
+REPO="${MDVIEW_REPO:-https://github.com/leviathan003/MdView}"
 APP="${XDG_DATA_HOME:-$HOME/.local/share}/mdview"
 BIN="$HOME/.local/bin"
 

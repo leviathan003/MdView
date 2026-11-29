@@ -40,21 +40,21 @@ it's missing.
 **Linux and macOS** (bash, zsh, fish):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/OWNER/mdview/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/leviathan003/MdView/main/install.sh | sh
 ```
 
 **Windows** (PowerShell 5.1 or 7):
 
 ```powershell
-irm https://raw.githubusercontent.com/OWNER/mdview/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/leviathan003/MdView/main/install.ps1 | iex
 ```
 
 From a clone or a downloaded copy, run `./install.sh`. On Windows, run
 `powershell -ExecutionPolicy Bypass -File install.ps1`.
 
 > [!NOTE]
-> `OWNER` is the GitHub account the repository lives under. Replace it in the two lines above and in the
-> `REPO=` / `$Repo =` line at the top of each installer. You can also set `MDVIEW_REPO` to point at a fork.
+> To install from a fork, set `MDVIEW_REPO` to its URL (for example `https://github.com/you/MdView`) before running
+> the installer.
 
 What the installer does:
 

@@ -1,8 +1,8 @@
 # mdview installer for Windows (PowerShell 5.1 and 7): private venv, `mdview` command, `cat` for markdown.
-# From a checkout: powershell -ExecutionPolicy Bypass -File install.ps1    From the web: irm <raw-url>/install.ps1 | iex
+# From a checkout: powershell -ExecutionPolicy Bypass -File install.ps1    From the web: irm https://raw.githubusercontent.com/leviathan003/MdView/main/install.ps1 | iex
 # Re-running upgrades in place. $env:MDVIEW_REPO overrides the repository URL.
 $ErrorActionPreference = 'Stop'
-$Repo = if ($env:MDVIEW_REPO) { $env:MDVIEW_REPO } else { 'https://github.com/OWNER/mdview' }
+$Repo = if ($env:MDVIEW_REPO) { $env:MDVIEW_REPO } else { 'https://github.com/leviathan003/MdView' }
 $App = Join-Path $env:LOCALAPPDATA 'mdview'
 function Say($msg) { Write-Host "==> $msg" -ForegroundColor Cyan }
 
